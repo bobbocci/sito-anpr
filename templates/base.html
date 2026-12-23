@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{% endblock %}</title>
 <meta name="description" content="{% block description %}{% endblock %}">
+{% if preview %}<meta name="claude:search" content="Anteprima del nuovo sito statico dell’Accademia Nautica Panta Rei, scuola nautica a Roma e Ostia: patente nautica, corsi di vela, vacanze a vela. Grafica in rosso e antracite con titoli condensati e tagli diagonali. Sito di presentazione da sfogliare pagina per pagina.">{% endif %}
 {% if preview or noindex or not site.online %}
 <meta name="robots" content="noindex, nofollow">
 {% else %}
