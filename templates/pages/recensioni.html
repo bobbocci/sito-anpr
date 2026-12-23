@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}Recensioni | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Cosa dicono di Panta Rei le persone che hanno preso la patente nautica o fatto un corso di vela con noi.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/recensioni/",
+   "url": "https://www.accademianauticapantarei.it/recensioni/",
+   "name": "Recensioni - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-12-01T14:58:51+00:00",
+   "dateModified": "2026-12-01T15:20:41+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/recensioni/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/recensioni/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/recensioni/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Recensioni"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-eyebrow">Recensioni</p>
+<h1>Le recensioni dei nostri allievi</h1>
+<p class="anpr-lead">Cosa dicono di Panta Rei le persone che hanno preso la patente nautica o fatto un corso di vela con noi. Sono le recensioni pubblicate su Google, mostrate così come sono.</p>
+</section>
+<section class="anpr-s anpr-band-white">
+<div data-anpr-rec="" id="anpr-rec">
+<div class="anpr-rec-summary" id="anpr-rec-summary"><p class="anpr-rec-msg">Caricamento delle recensioni…</p></div>
+<div class="anpr-rec-list" id="anpr-rec-list"></div>
+<p class="anpr-rec-foot" id="anpr-rec-foot"></p>
+</div>
+</section>
+<section class="anpr-s anpr-section">
+<div class="anpr-cta">
+<h2>Vuoi essere il prossimo?</h2>
+<p>Raccontaci che barca vuoi condurre e dove vuoi navigare: ti diciamo quale corso fa per te.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Chiedi informazioni</a>
+<a class="btn btn-ghost" href="{{ url('corsi/') }}">Scopri i corsi</a>
+</div>
+</div>
+</section>
+{% endblock %}

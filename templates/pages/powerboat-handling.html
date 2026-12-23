@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block title %}Corso di guida barca a motore e gommone | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Guidare una barca a motore non è semplice come sembra, e spesso la patente nautica da sola non basta per farlo con sicurezza e piacere.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/powerboat-handling/",
+   "url": "https://www.accademianauticapantarei.it/powerboat-handling/",
+   "name": "Corso di guida barca a motore e gommone - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-11-30T22:50:10+00:00",
+   "dateModified": "2026-12-16T18:24:06+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/powerboat-handling/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/powerboat-handling/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/powerboat-handling/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Corsi",
+     "item": "https://www.accademianauticapantarei.it/corsi/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Corso di guida barca a motore e gommone"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-crumbs"><a href="{{ url('corsi/') }}">Corsi</a><span class="anpr-crumbs-sep">/</span>Corso di guida barca a motore e gommone</p>
+<p class="anpr-eyebrow">Corso a motore</p>
+<h1>Corso di guida barca a motore e gommone</h1>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<h2>Condurre una barca a motore in sicurezza</h2>
+<p>Guidare una barca a motore non è semplice come sembra, e spesso la patente nautica da sola non basta per farlo con sicurezza e piacere. Il corso ti insegna come si comporta una barca a motore in mare.</p>
+<h2>Come funziona</h2>
+<div class="table"><table><thead><tr><th>Cosa</th><th>Dettaglio</th></tr></thead><tbody><tr><td>Costo</td><td>80 € a uscita, carburante escluso <span class="todo">[Prezzo ripreso dal sito attuale: da confermare con il cliente.]</span></td></tr><tr><td>Dove</td><td>canale di Fiumara Grande (Fiumicino) e tratto di mare tra il Porto Turistico di Roma e Fiumicino</td></tr><tr><td>Livello</td><td>principianti e neopatentati</td></tr></tbody></table></div>
+<h2>Cosa imparerai</h2>
+<ul>
+<li>Terminologia marinaresca di base.</li>
+<li>Preparare la barca.</li>
+<li>Gestire carburante e consumi.</li>
+<li>La planata.</li>
+<li>I nodi.</li>
+<li>Meteorologia applicata di base.</li>
+<li>Regolare il motore: invertitore, acceleratore, trim.</li>
+<li>Navigazione a vista.</li>
+<li>Manovre di recupero dell’uomo a mare.</li>
+<li>Precauzioni e manovre con il cattivo tempo.</li>
+<li>Norme per prevenire gli abbordi in mare.</li>
+<li>Sicurezza a bordo e in mare.</li>
+<li>Ancoraggio.</li>
+</ul>
+<p>Vuoi spingerti oltre? Prova la <a href="{{ url('hi-speed-powerboat-handling/') }}">guida veloce in barca a motore</a>.</p>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Prenota la tua uscita</h2>
+<p>Scrivici su WhatsApp o chiama il <a href="tel:+393389943245">338 994 3245</a> per scegliere date e orari.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Prenota una uscita</a>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white">
+<p class="anpr-eyebrow">Potrebbe interessarti</p>
+<h2>Altri corsi</h2>
+<div class="cols anpr-cards">
+<div class="col">
+<div class="anpr-card">
+<h3>Corso di guida veloce in barca a motore</h3>
+<p>Sfruttare al meglio scafo e motore senza rinunciare a sicurezza e comfort è più difficile che andare al massimo. Questo corso…</p>
+<p class="anpr-more"><a href="{{ url('hi-speed-powerboat-handling/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Corso di ormeggio a Ostia</h3>
+<p>Un corso tematico, di teoria e pratica, sulle manovre in porto: è per chiunque voglia ormeggiare e disormeggiare in…</p>
+<p class="anpr-more"><a href="{{ url('corso-di-ormeggio/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Patente nautica entro 12 miglia</h3>
+<p>La patente entro 12 miglia ti permette di navigare lungo la costa con barche a motore e a vela. È il percorso scelto da chi…</p>
+<p class="anpr-more"><a href="{{ url('patente-nautica-entro-12-miglia/') }}">Scopri →</a></p>
+</div>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('corsi/') }}">Tutti i corsi →</a></p>
+</section>
+{% endblock %}

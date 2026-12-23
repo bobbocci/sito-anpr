@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% block title %}Corso di ormeggio a Ostia | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Un corso tematico, di teoria e pratica, sulle manovre in porto: è per chiunque voglia ormeggiare e disormeggiare in sicurezza, anche con meteo sfavorevole.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/corso-di-ormeggio/",
+   "url": "https://www.accademianauticapantarei.it/corso-di-ormeggio/",
+   "name": "Corso di ormeggio a Ostia - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-11-30T22:50:09+00:00",
+   "dateModified": "2026-12-18T11:35:31+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/corso-di-ormeggio/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/corso-di-ormeggio/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/corso-di-ormeggio/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Corsi",
+     "item": "https://www.accademianauticapantarei.it/corsi/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Corso di ormeggio a Ostia"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-crumbs"><a href="{{ url('corsi/') }}">Corsi</a><span class="anpr-crumbs-sep">/</span>Corso di ormeggio a Ostia</p>
+<p class="anpr-eyebrow">Corso di vela</p>
+<h1>Corso di ormeggio a Ostia</h1>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<h2>Ormeggiare senza ansia, anche con il vento</h2>
+<p>Un corso tematico, di teoria e pratica, sulle manovre in porto: è per chiunque voglia ormeggiare e disormeggiare in sicurezza, anche con meteo sfavorevole.</p>
+<h2>Come funziona</h2>
+<div class="table"><table><thead><tr><th>Cosa</th><th>Dettaglio</th></tr></thead><tbody><tr><td>Incontri</td><td>di solito 3, con teoria, uscite in mare e manovre in porto</td></tr><tr><td>Durata</td><td>circa 2 ore a incontro</td></tr><tr><td>Costo</td><td>70 € a lezione</td></tr><tr><td>Dove</td><td><a href="{{ url('scuola-nautica-ostia/') }}">Porto Turistico di Roma, Ostia</a></td></tr><tr><td>Livello</td><td>chi conduce già una barca e vuole migliorare in porto</td></tr></tbody></table></div>
+<p>Il programma si può adattare alle esigenze dell’allievo.</p>
+<h2>Cosa imparerai</h2>
+<ul>
+<li>Ormeggio e disormeggio di poppa e all’inglese (a murata).</li>
+<li>Quali cime usare: alla lunga, traversini, spring.</li>
+<li>Preparare le cime e i nodi giusti.</li>
+<li>Usare il motore in manovra e l’effetto evolutivo dell’elica.</li>
+<li>Invertire la rotta in spazi stretti e manovrare in retromarcia.</li>
+<li>Accostare a murata.</li>
+<li>Ormeggiare di poppa con l’ancora.</li>
+<li>Disormeggiare con vento forte contrario.</li>
+</ul>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Prenota il corso</h2>
+<p>Scrivici su WhatsApp o chiama il <a href="tel:+393389943245">338 994 3245</a> per scegliere date e orari.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Prenota il corso</a>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white">
+<p class="anpr-eyebrow">Potrebbe interessarti</p>
+<h2>Altri corsi</h2>
+<div class="cols anpr-cards">
+<div class="col">
+<div class="anpr-card">
+<h3>Corso di guida barca a motore e gommone</h3>
+<p>Guidare una barca a motore non è semplice come sembra, e spesso la patente nautica da sola non basta per farlo con sicurezza…</p>
+<p class="anpr-more"><a href="{{ url('powerboat-handling/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Corso di vela di perfezionamento a Ostia</h3>
+<p>Il corso di perfezionamento è per chi ha già fatto un corso di vela base o ha esperienza a vela, magari su derive, e vuole…</p>
+<p class="anpr-more"><a href="{{ url('corso-vela-di-perfezionamento/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Crociera scuola in barca a vela</h3>
+<p>La crociera scuola è adatta a chi si avvicina alla vela per la prima volta e a chi ha già navigato e vuole migliorare. Si…</p>
+<p class="anpr-more"><a href="{{ url('crociera-scuola/') }}">Scopri →</a></p>
+</div>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('corsi/') }}">Tutti i corsi →</a></p>
+</section>
+{% endblock %}

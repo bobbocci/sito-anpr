@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% block title %}Dove siamo: aula a Roma Nord e barche a Ostia{% endblock %}
+{% block description %}Lezioni di teoria a Roma Nord, in Via di Settebagni; uscite in barca al Porto Turistico di Roma, a Ostia, pontile H/B. Indirizzi e come arrivare.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/dove-siamo/",
+   "url": "https://www.accademianauticapantarei.it/dove-siamo/",
+   "name": "Dove siamo: aula a Roma Nord e barche a Ostia",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-10-15T20:45:05+00:00",
+   "dateModified": "2026-12-01T22:26:01+00:00",
+   "description": "Lezioni di teoria a Roma Nord, in Via di Settebagni; uscite in barca al Porto Turistico di Roma, a Ostia, pontile H/B. Indirizzi e come arrivare.",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/dove-siamo/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/dove-siamo/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/dove-siamo/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Dove siamo"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-eyebrow">Dove siamo</p>
+<h1>Dove siamo</h1>
+<p class="anpr-lead">Due sedi per la teoria, a Roma Nord e a Ostia. Le uscite in barca partono dal Porto Turistico di Roma.</p>
+</section>
+<section class="anpr-s anpr-band-white">
+<div class="cols anpr-cards anpr-cards-top">
+<div class="col">
+<div class="anpr-card anpr-card-white anpr-place">
+<p class="anpr-place-tag">Aula di teoria</p>
+<h2>Roma Nord</h2>
+<p>Via di Settebagni 390, 00139 Roma. Qui si tengono le lezioni di teoria della patente nautica.</p>
+<p>Tel. <a href="tel:+3906452218237">06 4522 18237</a></p>
+<p><strong>Orari:</strong> dal lunedì al giovedì, 19:30–22:00, su appuntamento</p>
+<p class="anpr-more"><a href="{{ url('scuola-nautica-roma-nord/') }}">Scopri la sede di Roma Nord →</a></p>
+<div class="btns">
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Accademia%20Nautica%20Panta%20Rei%20Roma%20Nord&amp;query_place_id=ChIJfefR5UZnLxMRR3ifKIaohLY" rel="noreferrer noopener" target="_blank">Apri in Google Maps</a>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card anpr-card-white anpr-place">
+<p class="anpr-place-tag">Aula di teoria e barche</p>
+<h2>Porto Turistico di Roma, Ostia</h2>
+<p>Lungomare Duca degli Abruzzi 84, int. 833, 00121 Roma: l’aula è il locale 833 all’interno del Porto Turistico di Roma, a Ostia. Qui si tengono le lezioni di teoria e partono le uscite in barca, dal pontile H/B.</p>
+<p>Tel. <a href="tel:+390679788739">06 7978 8739</a></p>
+<p><strong>Orari:</strong> tutti i giorni, 10:00–20:00, su appuntamento</p>
+<p class="anpr-more"><a href="{{ url('scuola-nautica-ostia/') }}">Scopri la sede di Ostia →</a></p>
+<div class="btns">
+<a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Accademia%20Nautica%20Panta%20Rei%20Porto%20Turistico%20di%20Roma&amp;query_place_id=ChIJu3-c30_7JRMRRTqkD9jGH98" rel="noreferrer noopener" target="_blank">Apri in Google Maps</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Vieni a trovarci</h2>
+<p>Passa a vedere l’aula e le barche prima di iscriverti: chiamaci per fissare un appuntamento.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Fissa un appuntamento</a>
+<a class="btn btn-ghost" href="https://wa.me/393389943245?text=Ciao%2C%20vorrei%20informazioni%20sui%20corsi%20di%20patente%20nautica" rel="noreferrer noopener" target="_blank">Scrivici su WhatsApp</a>
+<a class="btn btn-ghost" href="tel:+393389943245">Chiama Giordano</a>
+</div>
+</div>
+</section>
+{% endblock %}

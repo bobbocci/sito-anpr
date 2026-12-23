@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+{% block title %}Dalla patente entro 12 miglia a senza limiti: integrazione{% endblock %}
+{% block description %}Hai la patente entro 12 miglia? Estendila oltre le 12 miglia con la sola teoria: 370 €, nessuna nuova prova in mare. Corsi a Roma e Ostia.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/integrazione-da-entro-le-12-miglia-senza-limiti/",
+   "url": "https://www.accademianauticapantarei.it/integrazione-da-entro-le-12-miglia-senza-limiti/",
+   "name": "Dalla patente entro 12 miglia a senza limiti: integrazione",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-10-15T20:45:05+00:00",
+   "dateModified": "2026-12-16T17:44:27+00:00",
+   "description": "Hai la patente entro 12 miglia? Estendila oltre le 12 miglia con la sola teoria: 370 €, nessuna nuova prova in mare. Corsi a Roma e Ostia.",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/integrazione-da-entro-le-12-miglia-senza-limiti/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/integrazione-da-entro-le-12-miglia-senza-limiti/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/integrazione-da-entro-le-12-miglia-senza-limiti/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Patente nautica",
+     "item": "https://www.accademianauticapantarei.it/patente-nautica/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Estendi la patente entro 12 miglia a senza limiti"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-crumbs"><a href="{{ url('patente-nautica/') }}">Patente nautica</a><span class="anpr-crumbs-sep">/</span>Estendi la patente entro 12 miglia a senza limiti</p>
+<p class="anpr-eyebrow">Patente nautica</p>
+<h1>Estendi la patente entro 12 miglia a senza limiti</h1>
+<p class="anpr-lead">Non c’è un nuovo esame pratico in mare, a meno che tu non voglia estendere anche il tipo di propulsione (per esempio da solo motore a vela e motore).</p>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<h2>Come funziona l’integrazione</h2>
+<p>Se hai già la patente entro 12 miglia, puoi estenderla alla categoria senza limiti seguendo solo il corso di teoria. Questo percorso è detto anche estensione oltre le 12 miglia.</p>
+<div class="table"><table><thead><tr><th>Cosa</th><th>Dettaglio</th></tr></thead><tbody><tr><td>Corso</td><td>solo teoria: 12 lezioni da 2 ore, una a settimana, a <a href="{{ url('scuola-nautica-roma-nord/') }}">Roma Nord</a> o al <a href="{{ url('scuola-nautica-ostia/') }}">Porto di Roma</a></td></tr><tr><td>Inizio</td><td>novembre o dicembre 2026</td></tr><tr><td>Costo del corso</td><td>370 €</td></tr><tr><td>Tasse d’esame</td><td>circa 98 €</td></tr><tr><td>Visita medica</td><td>circa 60 € + marca da bollo da 16 €</td></tr><tr><td>Materiale didattico (facoltativo)</td><td>circa 90 € (kit senza limiti, con 4 carte nautiche)</td></tr><tr><td>Pratica in barca</td><td>non prevista</td></tr><tr><td>Esame</td><td>prova di teoria e carteggio</td></tr></tbody></table></div>
+<h2>A chi serve</h2>
+<p>A chi ha già la patente entro 12 miglia e vuole navigare in alto mare, noleggiare barche all’estero o fare traversate.</p>
+<h2>Domande frequenti</h2>
+<p><strong>Posso farla subito dopo aver preso la patente entro 12 miglia?</strong> Sì.</p>
+<p><strong>Quanto costa in tutto?</strong> Al corso di 370 € si aggiungono tasse d’esame e materiale. Il dettaglio è in <a href="{{ url('costo-patente-nautica/') }}">quanto costa la patente nautica</a>.</p>
+<p><strong>Meglio fare subito il corso senza limiti?</strong> Se parti da zero, conviene iniziare con il corso <a href="{{ url('patente-nautica-entro-12-miglia/') }}">Patente nautica entro 12 miglia</a> , è un primo ostacolo da superare con più facilità.</p>
+<p class="anpr-note">Prima di iscriverti: leggi la guida ai <a href="{{ url('requisiti-patente-nautica/') }}">requisiti per la patente nautica</a> (età, visita medica, documenti).</p>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Iscriviti</h2>
+<p>Chiamaci al <a href="tel:+393389943245">338 994 3245</a> e ti diciamo quando parte la prossima sessione di teoria.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Chiedi l’integrazione</a>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white">
+<p class="anpr-eyebrow">Patente nautica</p>
+<h2>Le altre patenti e i costi</h2>
+<div class="cols anpr-cards">
+<div class="col">
+<div class="anpr-card">
+<h3>Patente nautica senza limiti dalla costa</h3>
+<p>La patente senza limiti ti abilita a navigare oltre le 12 miglia dalla costa, anche in alto mare, con barche a motore e a…</p>
+<p class="anpr-more"><a href="{{ url('patente-nautica-senza-limiti/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Integrazione vela: estendi la patente nautica a motore</h3>
+<p>Hai già la patente nautica a motore e vuoi condurre anche una barca a vela? Con l’integrazione vela estendi la tua patente…</p>
+<p class="anpr-more"><a href="{{ url('integrazione-vela-motore/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Quanto costa la patente nautica a Roma e Ostia</h3>
+<p>Per la patente nautica entro 12 miglia la spesa complessiva va da circa 1.000 a circa 1.450 euro. Dipende soprattutto dal…</p>
+<p class="anpr-more"><a href="{{ url('costo-patente-nautica/') }}">Scopri →</a></p>
+</div>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('patente-nautica/') }}">Tutte le patenti →</a></p>
+</section>
+{% endblock %}

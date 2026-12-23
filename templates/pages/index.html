@@ -1,0 +1,230 @@
+{% extends "base.html" %}
+{% block title %}Accademia Nautica Panta Rei | Patente nautica a Roma e Ostia{% endblock %}
+{% block description %}Scuola nautica a Roma e Ostia: corsi per la patente nautica entro 12 miglia e senza limiti e corsi di vela.{% endblock %}
+{% block og_image %}static/img/IMG_3587.jpg{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei | Patente nautica a Roma e Ostia",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "about": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "primaryImageOfPage": {
+    "@id": "https://www.accademianauticapantarei.it/#primaryimage"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#primaryimage"
+   },
+   "thumbnailUrl": "https://www.accademianauticapantarei.it/static/img/IMG_3587.jpg",
+   "datePublished": "2026-10-15T12:00:00+00:00",
+   "dateModified": "2026-12-18T11:25:41+00:00",
+   "description": "Scuola nautica a Roma e Ostia: corsi per la patente nautica entro 12 miglia e senza limiti e corsi di vela.",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "ImageObject",
+   "inLanguage": "it-IT",
+   "@id": "https://www.accademianauticapantarei.it/#primaryimage",
+   "url": "https://www.accademianauticapantarei.it/static/img/IMG_3587.jpg",
+   "contentUrl": "https://www.accademianauticapantarei.it/static/img/IMG_3587.jpg",
+   "width": 768,
+   "height": 1024
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="home-hero">
+<div class="home-hero-panel" aria-hidden="true">
+<div class="slideshow">
+<figure class="is-visibile"><img src="{{ url('static/img/IMG_3587.jpg') }}" alt="" width="768" height="1024" fetchpriority="high"></figure>
+<figure><img src="{{ url('static/img/anpr-ostia-equipaggio-a-prua.jpg') }}" alt="" width="1800" height="1197" loading="lazy"></figure>
+<figure><img src="{{ url('static/img/anpr-ostia-al-timone.jpg') }}" alt="" width="1800" height="1208" loading="lazy"></figure>
+<figure><img src="{{ url('static/img/anpr-ostia-winch-a-bordo.jpg') }}" alt="" width="1197" height="1800" loading="lazy"></figure>
+</div>
+</div>
+<div class="home-hero-stripe" aria-hidden="true"></div>
+<div class="in">
+<div class="home-hero-text">
+<p class="coord">41°44′ N · 12°15′ E — Accademia Nautica Panta Rei</p>
+<h1>Scuola nautica a Roma e <em>Ostia</em></h1>
+<p class="anpr-lead">Patente nautica a vela e a motore, corsi di vela d’altura, ormeggio e formazione skipper. Teoria a Roma Nord e a Ostia, uscite in barca dal Porto Turistico di Roma.</p>
+<div class="btns">
+<a class="btn btn-dark" href="{{ url('patente-nautica/') }}">Scopri la patente nautica →</a>
+<a class="btn btn-ghost" href="{{ url('corsi/') }}">Corsi di vela</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="anpr-s anpr-dark">
+<div class="sec-head"><span class="num">01</span><h2>Cosa puoi fare con noi</h2></div>
+<div class="anpr-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<a class="home-card" href="{{ url('patente-nautica-entro-12-miglia/') }}">
+<span class="kicker">Partenze aprile · ottobre</span>
+<h3>Patente entro 12 miglia</h3>
+<p>Per chi vuole navigare lungo la costa con barche a motore e a vela.</p>
+<span class="go">Vai al corso →</span>
+</a>
+<a class="home-card" href="{{ url('patente-nautica-senza-limiti/') }}">
+<span class="kicker">Partenze aprile · ottobre</span>
+<h3>Patente senza limiti</h3>
+<p>Per chi vuole navigare oltre le 12 miglia, anche in alto mare.</p>
+<span class="go">Vai al corso →</span>
+</a>
+<a class="home-card home-card-red" href="{{ url('corso-vela-di-base/') }}">
+<span class="kicker">Tutto l’anno · su richiesta</span>
+<h3>Corsi di vela</h3>
+<p>Per chi vuole imparare a condurre una barca a vela, partendo da zero.</p>
+<span class="go">Vai al corso →</span>
+</a>
+</div>
+<p style="margin-top:36px">Hai già la patente entro 12 miglia? <a href="{{ url('integrazione-da-entro-le-12-miglia-senza-limiti/') }}">Estendila senza limiti con la sola teoria.</a> Hai la patente solo motore? <a href="{{ url('integrazione-vela-motore/') }}">Estendila a vela e motore.</a></p>
+<p class="anpr-more"><a href="{{ url('corsi/') }}" style="color:#fff">Tutti i corsi →</a></p>
+</section>
+
+<section class="anpr-s">
+<div class="cols anpr-gap-lg">
+<div class="col">
+<div class="sec-head"><span class="num">02</span><h2>Perché Panta Rei</h2></div>
+<p class="anpr-lead">In una scuola nautica contano tre cose: chi ti insegna, quanto tempo passi in barca e quanto sai in anticipo cosa spenderai.</p>
+<figure class="home-photo"><img src="{{ url('static/img/Lezione_Vela.jpg') }}" alt="Lezione pratica di vela a bordo: un allievo al timone con l’istruttore" width="1350" height="1800" loading="lazy"></figure>
+</div>
+<div class="col">
+<ul class="home-why">
+<li><span class="letter">A</span><div><h3>Chi ti insegna</h3><p>Il corso è guidato da Giordano Battistelli, istruttore FIV di 3° livello e istruttore di vela da oltre vent’anni. Gruppi piccoli, istruttore sempre a bordo e un percorso chiaro dal primo giorno all’esame.</p></div></li>
+<li><span class="letter">B</span><div><h3>Si impara in barca</h3><p>Le uscite fanno parte del percorso, non sono un extra: il minimo è di 7 per il corso entro 12 miglia.</p></div></li>
+<li><span class="letter">C</span><div><h3>Costi chiari prima di iniziare</h3><p>Nella pagina <a href="{{ url('costo-patente-nautica/') }}">quanto costa la patente nautica</a> trovi tutte le voci una per una.</p></div></li>
+<li><span class="letter">D</span><div><h3>Un unico referente</h3><p>Dalla prima lezione all’esame segui sempre lo stesso istruttore e lo stesso gruppo.</p></div></li>
+</ul>
+<p class="anpr-more"><a href="{{ url('chi-siamo/') }}">Chi siamo →</a></p>
+</div>
+</div>
+</section>
+
+<section class="anpr-s anpr-grey">
+<div class="sec-head"><span class="num">03</span><h2>Cosa dicono gli allievi</h2></div>
+<div data-anpr-rec="" data-lazy="1" data-max="3" data-mode="home">
+<div class="anpr-rec-summary"></div>
+<div class="anpr-rec-list"></div>
+<p class="anpr-rec-foot"></p>
+</div>
+</section>
+
+<section class="anpr-s">
+<div class="sec-head"><span class="num">04</span><h2>Le nostre barche</h2><p>Tre barche di proprietà: due a vela per la scuola di vela e una a motore per la patente e i corsi a motore.</p></div>
+<div class="cols anpr-cards" style="margin-top:0">
+<div class="col"><div class="anpr-boat">
+<figure class="anpr-boat-img"><img src="{{ url('static/img/crociera_ponza_orion.jpeg') }}" alt="Orion, Beneteau First 40.7, in crociera a Ponza" width="1800" height="1351" loading="lazy"></figure>
+<div class="anpr-boat-name"><h3>Orion</h3><p>Beneteau First 40.7</p></div>
+</div></div>
+<div class="col"><div class="anpr-boat">
+<figure class="anpr-boat-img"><img src="{{ url('static/img/1650212183824.jpg') }}" alt="Bonheur, Beneteau First 36.7" width="1600" height="1204" loading="lazy"></figure>
+<div class="anpr-boat-name"><h3>Bonheur</h3><p>Beneteau First 36.7</p></div>
+</div></div>
+<div class="col"><div class="anpr-boat">
+<figure class="anpr-boat-img"><img src="{{ url('static/img/483E50FB-C6F3-4FAA-83E0-6A5406008ED7.jpeg') }}" alt="Baila, Saver 615 Walkaround" width="768" height="1024" loading="lazy"></figure>
+<div class="anpr-boat-name"><h3>Baila</h3><p>Saver 615 Walkaround</p></div>
+</div></div>
+</div>
+<p class="anpr-more"><a href="{{ url('la-flotta/') }}">Scopri la flotta →</a></p>
+</section>
+
+<section class="band-photo">
+<img src="{{ url('static/img/anpr-vela-tramonto.jpg') }}" alt="" width="1350" height="1800" loading="lazy">
+<div class="in">
+<span class="num">05</span>
+<h2>Vacanze a vela</h2>
+<p>Weekend alle isole Pontine, giornate in barca e aperitivi al tramonto, in partenza da Ostia.</p>
+<div class="btns"><a class="btn" href="{{ url('vacanze-a-vela/') }}">Scopri le vacanze a vela →</a></div>
+</div>
+</section>
+
+<section class="anpr-s">
+<div class="sec-head"><span class="num">06</span><h2>Dove ci trovi</h2></div>
+<div class="home-sedi">
+<div class="home-sede"><p class="kicker">Teoria della patente</p><h3>Roma Nord</h3><p>Lezioni di teoria in Via di Settebagni 390, 00139 Roma.</p><p class="anpr-more"><a href="{{ url('scuola-nautica-roma-nord/') }}">Scopri la sede di Roma Nord →</a></p></div>
+<div class="home-sede red"><p class="kicker">Teoria e uscite in barca</p><h3>Ostia</h3><p>Porto Turistico di Roma: lezioni di teoria e partenza delle uscite in barca, pontile H/B.</p><p class="anpr-more"><a href="{{ url('scuola-nautica-ostia/') }}">Scopri la sede di Ostia →</a></p></div>
+</div>
+<p class="anpr-more"><a href="{{ url('dove-siamo/') }}">Come arrivare →</a></p>
+</section>
+
+<section class="home-final">
+<div class="in">
+<h2>Inizia da una <em>telefonata</em></h2>
+<div>
+<p>Raccontaci che barca vuoi condurre e dove vuoi navigare: ti diciamo quale corso fa per te e quanto costa. Nessun impegno.</p>
+<div class="btns">
+<a class="btn" href="tel:+{{ site.tel_int }}">Chiama Giordano</a>
+<a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="https://wa.me/{{ site.tel_int }}?text={{ site.whatsapp_msg | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="{{ url('contatti/') }}">Scrivici dal modulo</a>
+</div>
+<p class="small">I corsi patente partono orientativamente ad aprile e ottobre, quando si raggiungono almeno 6 allievi.</p>
+</div>
+</div>
+</section>
+{% endblock %}

@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block title %}Contatti: scuola nautica Panta Rei, Roma e Ostia{% endblock %}
+{% block description %}Chiama, scrivi su WhatsApp o compila il modulo: ti rispondiamo sui corsi di patente nautica e vela a Roma e Ostia.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/contatti/",
+   "url": "https://www.accademianauticapantarei.it/contatti/",
+   "name": "Contatti: scuola nautica Panta Rei, Roma e Ostia",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-10-15T20:45:05+00:00",
+   "dateModified": "2026-12-01T15:35:30+00:00",
+   "description": "Chiama, scrivi su WhatsApp o compila il modulo: ti rispondiamo sui corsi di patente nautica e vela a Roma e Ostia.",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/contatti/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/contatti/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/contatti/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Contattaci"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-eyebrow">Contatti</p>
+<h1>Contattaci</h1>
+<p class="anpr-lead">Chiamaci o scrivici su WhatsApp: rispondiamo a domande su corsi, date e costi.</p>
+<div class="btns">
+<a class="btn" href="tel:+393389943245">Chiama Giordano</a>
+<a class="btn btn-ghost" href="https://wa.me/393389943245?text=Ciao%2C%20vorrei%20informazioni%20sui%20corsi%20di%20patente%20nautica" rel="noreferrer noopener" target="_blank">Scrivici su WhatsApp</a>
+</div>
+<p class="anpr-sub anpr-email">Oppure scrivi a <a href="mailto:giordano@accademianauticapantarei.it">giordano@accademianauticapantarei.it</a></p>
+<p class="anpr-sub anpr-email">Telefoni fissi: Roma Nord <a href="tel:+3906452218237">06 4522 18237</a> · Ostia <a href="tel:+390679788739">06 7978 8739</a></p>
+</section>
+<section class="anpr-s anpr-cipria">
+<div class="cols anpr-gap-lg anpr-form-cols">
+<div class="col">
+<p class="anpr-eyebrow anpr-eyebrow-dark">Scrivici dal modulo</p>
+<h2>Chiedi informazioni e le date del prossimo corso</h2>
+<p class="anpr-sub">Raccontaci che corso ti interessa: Giordano ti risponde personalmente con date, costi e tutto quello che ti serve per decidere.</p>
+</div>
+<div class="col">
+<form class="form-contatti" id="form-contatti" novalidate>
+<div class="fc-riga">
+<p class="form-contatti-campo"><label for="fc-nome">Nome e cognome *</label><input autocomplete="name" id="fc-nome" maxlength="150" name="nome" required="" type="text"/></p>
+<p class="form-contatti-campo"><label for="fc-email">Email *</label><input autocomplete="email" id="fc-email" maxlength="200" name="email" required="" type="email"/></p>
+</div>
+<div class="fc-riga">
+<p class="form-contatti-campo"><label for="fc-telefono">Telefono <span class="fc-facoltativo">(facoltativo)</span></label><input autocomplete="tel" id="fc-telefono" maxlength="30" name="telefono" type="tel"/></p>
+<p class="form-contatti-campo"><label for="fc-interesse">Mi interessa *</label><select id="fc-interesse" name="interesse" required="">
+<option value="">Scegli un argomento</option>
+<option value="patente-entro-12-miglia">Patente nautica entro 12 miglia</option>
+<option value="patente-senza-limiti">Patente nautica senza limiti</option>
+<option value="patente-individuale">Patente nautica individuale</option>
+<option value="integrazione">Integrazione a senza limiti</option>
+<option value="corso-vela">Corso di vela</option>
+<option value="vacanze-vela">Vacanze a vela</option>
+<option value="altro">Altro</option>
+</select></p>
+</div>
+<p class="form-contatti-campo"><label for="fc-messaggio">Messaggio <span class="fc-facoltativo">(facoltativo)</span></label><textarea id="fc-messaggio" maxlength="5000" name="messaggio" rows="5"></textarea></p>
+<p aria-hidden="true" class="fc-hp"><label for="fc-sito-web">Non compilare questo campo</label><input autocomplete="off" id="fc-sito-web" name="sito_web" tabindex="-1" type="text"/></p>
+<input id="fc-ts" name="ts" type="hidden" value=""/>
+<p class="fc-check"><input id="fc-newsletter" name="newsletter" type="checkbox" value="1"/><label for="fc-newsletter">Desidero ricevere la newsletter dell’Accademia con novità su corsi, uscite in mare e weekend. Puoi annullare l’iscrizione in qualsiasi momento.</label></p>
+<p class="form-contatti-invio"><button class="btn" type="submit">Invia la richiesta</button></p>
+<p class="fc-privacy">Inviando questo modulo dichiari di aver letto l’<a href="{{ url('privacy/') }}" rel="noopener" target="_blank">informativa sulla privacy</a>.</p>
+<p aria-live="polite" class="form-esito" role="status"></p>
+</form>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-section">
+<h2>Dove siamo</h2>
+<p class="anpr-sub">Due sedi, a Roma Nord e al Porto Turistico di Roma a Ostia.</p>
+<p class="anpr-more"><a href="{{ url('dove-siamo/') }}">Indirizzi e indicazioni →</a></p>
+</section>
+{% endblock %}

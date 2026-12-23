@@ -1,0 +1,45 @@
+{
+  "online": false,
+  "nome": "Accademia Nautica Panta Rei",
+  "dominio": "https://www.accademianauticapantarei.it",
+  "titolare": "Giordano Maria Battistelli",
+  "tel": "338 994 3245",
+  "tel_int": "393389943245",
+  "email": "giordano@accademianauticapantarei.it",
+  "piva": "15642791006",
+  "rea": "1604648",
+  "sede_legale": "Via Campagnano 60, Roma",
+  "gtm": "GTM-W3CGM5HF",
+  "google_api_key": "AIzaSyDMTGqgnWSb7E6DOdyX7xvHDgkQ6rcQOps",
+  "google_places": [
+    {"id": "ChIJfefR5UZnLxMRR3ifKIaohLY", "sede": "Roma Nord"},
+    {"id": "ChIJu3-c30_7JRMRRTqkD9jGH98", "sede": "Ostia"}
+  ],
+  "instagram": "https://www.instagram.com/accademianauticapantarei/",
+  "facebook": "https://www.facebook.com/accademianauticapantarei",
+  "whatsapp_msg": "Ciao, vorrei informazioni sui corsi di patente nautica",
+  "nav": [
+    {"label": "Patente nautica", "path": "patente-nautica/", "sub": [
+      {"label": "Entro 12 miglia", "path": "patente-nautica-entro-12-miglia/"},
+      {"label": "Senza limiti", "path": "patente-nautica-senza-limiti/"},
+      {"label": "Individuale", "path": "corso-patente-nautica-individuale/"},
+      {"label": "Da 12 miglia a senza limiti", "path": "integrazione-da-entro-le-12-miglia-senza-limiti/"},
+      {"label": "Integrazione vela", "path": "integrazione-vela-motore/"},
+      {"label": "Quanto costa", "path": "costo-patente-nautica/"},
+      {"label": "Requisiti", "path": "requisiti-patente-nautica/"}
+    ]},
+    {"label": "Corsi", "path": "corsi/"},
+    {"label": "Vacanze a vela", "path": "vacanze-a-vela/"},
+    {"label": "Dove siamo", "path": "dove-siamo/", "sub": [
+      {"label": "Ostia", "path": "scuola-nautica-ostia/"},
+      {"label": "Roma Nord", "path": "scuola-nautica-roma-nord/"}
+    ]},
+    {"label": "Chi siamo", "path": "chi-siamo/"}
+  ],
+  "sezioni": {
+    "patente-nautica/": ["patente-nautica-entro-12-miglia/", "patente-nautica-senza-limiti/", "corso-patente-nautica-individuale/", "integrazione-da-entro-le-12-miglia-senza-limiti/", "integrazione-vela-motore/", "costo-patente-nautica/", "requisiti-patente-nautica/", "faq-esame-patente-a-vela/", "inizio-corsi-patente-nautica/"],
+    "corsi/": ["corso-vela-di-base/", "corso-vela-di-perfezionamento/", "corso-di-ormeggio/", "corso-di-navigazione/", "crociera-scuola/", "flottiglia-didattica/", "primo-comando-assistito/", "skipper/", "corso-istruttore/", "powerboat-handling/", "hi-speed-powerboat-handling/", "personal-trainer-per-larmatore/"],
+    "vacanze-a-vela/": ["aperivela/", "aperitivo-solo-per-due/", "charter-day-cruise/", "charter-weekend/"],
+    "dove-siamo/": ["scuola-nautica-ostia/", "scuola-nautica-roma-nord/"]
+  }
+}

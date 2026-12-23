@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %}</title>
+<meta name="description" content="{% block description %}{% endblock %}">
+{% if preview or noindex or not site.online %}
+<meta name="robots" content="noindex, nofollow">
+{% else %}
+<meta name="robots" content="index, follow, max-image-preview:large">
+{% endif %}
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="{{ site.nome }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ site.dominio }}/{% block og_image %}static/img/IMG_3587.jpg{% endblock %}">
+<meta name="theme-color" content="#3A3B3D">
+<link rel="icon" href="{{ url('static/img/favicon-32.png') }}" sizes="32x32" type="image/png">
+<link rel="icon" href="{{ url('static/img/favicon-192.png') }}" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="{{ url('static/img/apple-touch-icon.png') }}">
+<link rel="preload" href="{{ url('static/fonts/barlow-condensed-latin-800-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ url('static/fonts/barlow-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ url('static/css/site.css') }}?v={{ ver('static/css/site.css') }}">
+{% if not preview %}
+<!-- Google Consent Mode v2: tutto negato finché l'utente non sceglie -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag('consent', 'default', {
+  'analytics_storage': 'denied', 'ad_storage': 'denied', 'ad_user_data': 'denied',
+  'ad_personalization': 'denied', 'functionality_storage': 'granted',
+  'security_storage': 'granted', 'wait_for_update': 500
+});
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','{{ site.gtm }}');</script>
+<link rel="stylesheet" href="{{ url('static/vendor/cookieconsent/cookieconsent.css') }}">
+{% endif %}
+{% block schema_tag %}{% if self.schema() | trim %}
+<script type="application/ld+json">
+{% block schema %}{% endblock %}
+</script>
+{% endif %}{% endblock %}
+{% block head %}{% endblock %}
+</head>
+<body class="{% if path == '' %}is-home{% else %}is-page{% endif %}">
+{% if not preview %}<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ site.gtm }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>{% endif %}
+<a class="skip" href="#main">Vai al contenuto</a>
+{% if preview %}<div class="preview-bar">Anteprima per la revisione: le parti in giallo non vanno online. Il modulo non invia.</div>{% endif %}
+<header class="site-header">
+<div class="bar">
+<a class="logo" href="{{ url('') }}"><img src="{{ url('static/img/panta-rei_orizzontale_colori.png') }}" alt="{{ site.nome }}" width="190" height="55"></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-toggle-bars" aria-hidden="true"></span><span class="menu-toggle-label">Menu</span></button>
+<nav id="menu" class="nav" aria-label="Menu principale">
+<ul>
+{% for item in site.nav %}
+<li{% if item.sub is defined %} class="has-sub"{% endif %}>
+<a href="{{ url(item.path) }}"{% if sezione == item.path %} aria-current="{{ 'page' if path == item.path else 'true' }}"{% endif %}><span class="nav-num">{{ '%02d' % loop.index }}</span> {{ item.label }}</a>
+{% if item.sub is defined %}
+<ul class="sub">
+{% for s in item.sub %}
+<li><a href="{{ url(s.path) }}"{% if path == s.path %} aria-current="page"{% endif %}>{{ s.label }}</a></li>
+{% endfor %}
+</ul>
+{% endif %}
+</li>
+{% endfor %}
+<li class="nav-contatti"><a href="{{ url('contatti/') }}"{% if path == 'contatti/' %} aria-current="page"{% endif %}>Contatti</a></li>
+</ul>
+</nav>
+<a class="btn btn-sm header-cta" href="tel:+{{ site.tel_int }}">Chiama Giordano</a>
+</div>
+</header>
+
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+<div class="in">
+<div class="footer-cols">
+<div class="footer-brand">
+<img src="{{ url('static/img/panta-rei_orizzontale_negativo.png') }}" alt="{{ site.nome }}" width="180" height="52" loading="lazy">
+<p>Scuola nautica a Roma e Ostia</p>
+<p class="footer-social"><a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a> · <a href="{{ site.facebook }}" target="_blank" rel="noopener">Facebook</a></p>
+</div>
+<div>
+<p class="footer-h">Il sito</p>
+<ul>
+<li><a href="{{ url('patente-nautica/') }}">Patenti nautiche</a></li>
+<li><a href="{{ url('corsi/') }}">Corsi di vela</a></li>
+<li><a href="{{ url('vacanze-a-vela/') }}">Vacanze a vela</a></li>
+<li><a href="{{ url('la-flotta/') }}">Le barche</a></li>
+<li><a href="{{ url('chi-siamo/') }}">Chi siamo</a></li>
+<li><a href="{{ url('recensioni/') }}">Recensioni</a></li>
+</ul>
+</div>
+<div>
+<p class="footer-h">Contatti</p>
+<ul>
+<li><a href="tel:+{{ site.tel_int }}">Tel. {{ site.tel }}</a></li>
+<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+<li><a href="{{ url('dove-siamo/') }}">Dove siamo</a></li>
+<li><a href="{{ url('contatti/') }}">Contattaci</a></li>
+<li><a href="{{ url('privacy/') }}">Privacy e cookie</a></li>
+<li><a href="#" data-cc="show-preferencesModal">Preferenze cookie</a></li>
+</ul>
+</div>
+</div>
+<div class="legal">© {{ anno }} {{ site.nome }} di {{ site.titolare }} · {{ site.sede_legale }} · P.IVA {{ site.piva }} – REA {{ site.rea }}</div>
+</div>
+</footer>
+
+<div class="mobile-bar">
+<a href="tel:+{{ site.tel_int }}">Chiama</a>
+<a href="https://wa.me/{{ site.tel_int }}?text={{ site.whatsapp_msg | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+window.ANPR = {
+  privacy: "{{ url('privacy/') }}",
+  recensioni: "{{ url('recensioni/') }}",
+  form: "{{ url('invia-email.php') }}",
+  preview: {{ 'true' if preview else 'false' }}
+};
+window.ANPR_RECENSIONI = {{ {'apiKey': site.google_api_key, 'places': site.google_places} | tojson }};
+</script>
+<script src="{{ url('static/js/site.js') }}?v={{ ver('static/js/site.js') }}" defer></script>
+<script src="{{ url('static/js/recensioni.js') }}?v={{ ver('static/js/recensioni.js') }}" defer></script>
+{% if not preview %}
+<script src="{{ url('static/vendor/cookieconsent/cookieconsent.umd.js') }}" defer></script>
+<script src="{{ url('static/js/cookie.js') }}?v={{ ver('static/js/cookie.js') }}" defer></script>
+{% endif %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

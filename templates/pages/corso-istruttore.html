@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block title %}Corso istruttore di vela | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Il corso è per chi vuole fare l’istruttore. Un buon istruttore sa ascoltare, comunicare e ispirare, e sa tirare fuori le capacità degli allievi.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/corso-istruttore/",
+   "url": "https://www.accademianauticapantarei.it/corso-istruttore/",
+   "name": "Corso istruttore di vela - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-11-30T22:50:10+00:00",
+   "dateModified": "2026-12-01T12:12:56+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/corso-istruttore/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/corso-istruttore/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/corso-istruttore/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Corsi",
+     "item": "https://www.accademianauticapantarei.it/corsi/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Corso istruttore di vela"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-crumbs"><a href="{{ url('corsi/') }}">Corsi</a><span class="anpr-crumbs-sep">/</span>Corso istruttore di vela</p>
+<p class="anpr-eyebrow">Corso di vela</p>
+<h1>Corso istruttore di vela</h1>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<h2>Andare bene a vela non basta</h2>
+<p>Il corso è per chi vuole fare l’istruttore. Un buon istruttore sa ascoltare, comunicare e ispirare, e sa tirare fuori le capacità degli allievi: per questo il corso si concentra sul rapporto tra istruttore e allievo.</p>
+<h2>Cosa imparerai</h2>
+<ul>
+<li>Tecniche di comunicazione: comunicazione non verbale ed empatia.</li>
+<li>Dinamiche di gruppo e leadership.</li>
+<li>Teorie dell’apprendimento.</li>
+<li>Organizzare e gestire un’aula.</li>
+<li>Normativa delle scuole nautiche e delle scuole di vela.</li>
+<li>Affiliare una scuola a una federazione sportiva.</li>
+</ul>
+<h2>Durata e costo</h2>
+<p>Si definiscono in base alle esigenze e all’esperienza dell’allievo. <span class="todo">[Da definire con il cliente.]</span></p>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Parliamone</h2>
+<p>Scrivici su WhatsApp o chiama il <a href="tel:+393389943245">338 994 3245</a> per scegliere date e orari.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Richiedi informazioni</a>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white">
+<p class="anpr-eyebrow">Potrebbe interessarti</p>
+<h2>Altri corsi</h2>
+<div class="cols anpr-cards">
+<div class="col">
+<div class="anpr-card">
+<h3>Corso skipper: diventare autonomi al comando</h3>
+<p>Il percorso skipper riunisce in un unico pacchetto quattro corsi, per chi vuole imparare in modo completo e ordinato a…</p>
+<p class="anpr-more"><a href="{{ url('skipper/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Corso di navigazione a vela d’altura</h3>
+<p>Il corso è per chi vuole passare dalla teoria alla pratica del comando: si vive la vita di bordo, si impara a stabilire le…</p>
+<p class="anpr-more"><a href="{{ url('corso-di-navigazione/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Corso di vela di perfezionamento a Ostia</h3>
+<p>Il corso di perfezionamento è per chi ha già fatto un corso di vela base o ha esperienza a vela, magari su derive, e vuole…</p>
+<p class="anpr-more"><a href="{{ url('corso-vela-di-perfezionamento/') }}">Scopri →</a></p>
+</div>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('corsi/') }}">Tutti i corsi →</a></p>
+</section>
+{% endblock %}

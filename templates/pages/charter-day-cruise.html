@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+{% block title %}Crociera giornaliera in barca a vela | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Una giornata intera in barca a vela: si parte la mattina e si rientra al tramonto. Potete fare il bagno, provare a condurre la barca, aiutare lo skipper…{% endblock %}
+{% block og_image %}static/img/charter-dc.jpg{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/charter-day-cruise/",
+   "url": "https://www.accademianauticapantarei.it/charter-day-cruise/",
+   "name": "Crociera giornaliera in barca a vela - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "primaryImageOfPage": {
+    "@id": "https://www.accademianauticapantarei.it/charter-day-cruise/#primaryimage"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/charter-day-cruise/#primaryimage"
+   },
+   "thumbnailUrl": "https://www.accademianauticapantarei.it/static/img/charter-dc.jpg",
+   "datePublished": "2026-11-30T23:12:37+00:00",
+   "dateModified": "2026-12-18T11:33:47+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/charter-day-cruise/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/charter-day-cruise/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "ImageObject",
+   "inLanguage": "it-IT",
+   "@id": "https://www.accademianauticapantarei.it/charter-day-cruise/#primaryimage",
+   "url": "https://www.accademianauticapantarei.it/static/img/charter-dc.jpg",
+   "contentUrl": "https://www.accademianauticapantarei.it/static/img/charter-dc.jpg",
+   "width": 960,
+   "height": 481,
+   "caption": "Crociera giornaliera in barca a vela"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/charter-day-cruise/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Vacanze a vela",
+     "item": "https://www.accademianauticapantarei.it/vacanze-a-vela/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Crociera giornaliera in barca a vela"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero">
+<div class="cols anpr-gap-lg">
+<div class="col">
+<p class="anpr-crumbs"><a href="{{ url('vacanze-a-vela/') }}">Vacanze a vela</a><span class="anpr-crumbs-sep">/</span>Crociera giornaliera in barca a vela</p>
+<p class="anpr-eyebrow">In barca a vela</p>
+<h1>Crociera giornaliera in barca a vela</h1>
+<p class="anpr-lead">Una giornata intera in barca a vela: si parte la mattina e si rientra al tramonto. Potete fare il bagno, provare a condurre la barca, aiutare lo skipper nelle manovre o semplicemente prendere il sole.</p>
+</div>
+<div class="col">
+<figure class="anpr-hero-img anpr-hero-img-land"><img alt="Crociera giornaliera in barca a vela" decoding="async" height="481" loading="lazy" src="{{ url('static/img/charter-dc.jpg') }}" width="960"/></figure>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<p>A bordo trovate le bevande; il cibo lo portate voi, e c’è la possibilità di scaldarlo.</p>
+<div class="table"><table><thead><tr><th>Cosa</th><th>Dettaglio</th></tr></thead><tbody><tr><td>Durata</td><td>dalle 9:00 al tramonto</td></tr><tr><td>Imbarco</td><td><a href="{{ url('scuola-nautica-ostia/') }}">Porto Turistico di Roma (Ostia)</a> o Porto di Nettuno</td></tr><tr><td>Costo</td><td>da 80 € a persona </td></tr></tbody></table></div>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Prenota</h2>
+<p>Scrivici su WhatsApp o chiama il <a href="tel:+393389943245">338 994 3245</a> per scegliere la data.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Prenota la giornata in barca</a>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white">
+<p class="anpr-eyebrow">Potrebbe interessarti</p>
+<h2>Altre uscite in barca</h2>
+<div class="cols anpr-cards">
+<div class="col">
+<div class="anpr-card">
+<h3>Crociera weekend in barca a vela alle isole Pontine</h3>
+<p>Un fine settimana in barca a vela, adatto sia a chi va già a vela sia a chi è alla prima esperienza. Le mete principali sono…</p>
+<p class="anpr-more"><a href="{{ url('charter-weekend/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>AperiVela: aperitivo in barca a vela a Ostia</h3>
+<p>Un aperitivo italiano al tramonto, veleggiando con amici o famiglia: vino, stuzzichini e il mare intorno. Se volete, lo…</p>
+<p class="anpr-more"><a href="{{ url('aperivela/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Aperitivo in barca a vela per due</h3>
+<p>Un aperitivo al tramonto solo per voi due: si veleggia fino al crepuscolo, con vino, stuzzichini e nient’altro da fare che…</p>
+<p class="anpr-more"><a href="{{ url('aperitivo-solo-per-due/') }}">Scopri →</a></p>
+</div>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('vacanze-a-vela/') }}">Tutte le vacanze a vela →</a></p>
+</section>
+{% endblock %}

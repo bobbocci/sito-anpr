@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Vacanze in barca a vela a Roma e Ostia | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Non solo scuola: con l’Accademia puoi vivere il mare anche in vacanza, per un aperitivo al tramonto, una giornata o un intero weekend in barca a vela, con lo…{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/vacanze-a-vela/",
+   "url": "https://www.accademianauticapantarei.it/vacanze-a-vela/",
+   "name": "Vacanze in barca a vela a Roma e Ostia - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-11-30T23:12:38+00:00",
+   "dateModified": "2026-12-01T12:12:57+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/vacanze-a-vela/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/vacanze-a-vela/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/vacanze-a-vela/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Vacanze in barca a vela a Roma e Ostia"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-eyebrow">Vacanze a vela</p>
+<h1>Vacanze in barca a vela a Roma e Ostia</h1>
+<p class="anpr-lead">Non solo scuola: con l’Accademia puoi vivere il mare anche in vacanza, per un aperitivo al tramonto, una giornata o un intero weekend in barca a vela, con lo skipper a bordo.</p>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<div class="table"><table><thead><tr><th>Proposta</th><th>Per chi</th><th>Pagina</th></tr></thead><tbody><tr><td>AperiVela</td><td>Gruppi di amici o famiglie, da 4 a 8 persone</td><td><a href="{{ url('aperivela/') }}">Scopri</a></td></tr><tr><td>Aperitivo solo per due</td><td>Coppie</td><td><a href="{{ url('aperitivo-solo-per-due/') }}">Scopri</a></td></tr><tr><td>Crociera giornaliera</td><td>Chi vuole una giornata intera in mare</td><td><a href="{{ url('charter-day-cruise/') }}">Scopri</a></td></tr><tr><td>Crociera weekend</td><td>Chi vuole un fine settimana alle isole</td><td><a href="{{ url('charter-weekend/') }}">Scopri</a></td></tr></tbody></table></div>
+<p>Vuoi anche imparare? Scopri la <a href="{{ url('crociera-scuola/') }}">crociera scuola</a>.</p>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Prenota</h2>
+<p>Scrivici su WhatsApp o chiama il <a href="tel:+393389943245">338 994 3245</a> per scegliere la data.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Chiedi le date disponibili</a>
+</div>
+</div>
+</section>
+{% endblock %}

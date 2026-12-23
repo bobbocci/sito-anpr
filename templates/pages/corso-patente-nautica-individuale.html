@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+{% block title %}Corso patente nautica individuale a Roma | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Il corso individuale è pensato per chi non riesce a seguire il calendario di un gruppo: orari di lavoro variabili, turni, poco tempo o la voglia di andare al…{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/corso-patente-nautica-individuale/",
+   "url": "https://www.accademianauticapantarei.it/corso-patente-nautica-individuale/",
+   "name": "Corso patente nautica individuale a Roma - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-12-01T12:33:45+00:00",
+   "dateModified": "2026-12-16T17:44:28+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/corso-patente-nautica-individuale/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/corso-patente-nautica-individuale/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/corso-patente-nautica-individuale/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Patente nautica",
+     "item": "https://www.accademianauticapantarei.it/patente-nautica/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Corso patente nautica individuale a Roma"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-crumbs"><a href="{{ url('patente-nautica/') }}">Patente nautica</a><span class="anpr-crumbs-sep">/</span>Corso patente nautica individuale a Roma</p>
+<p class="anpr-eyebrow">Patente nautica</p>
+<h1>Corso patente nautica individuale a Roma</h1>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<h2>Per chi è questo corso</h2>
+<p>Il corso individuale è pensato per chi non riesce a seguire il calendario di un gruppo: orari di lavoro variabili, turni, poco tempo o la voglia di andare al proprio ritmo. Studi da solo con l’insegnante, che costruisce il percorso intorno ai tuoi impegni.</p>
+<p>Vale per la <a href="{{ url('patente-nautica-entro-12-miglia/') }}">patente entro 12 miglia</a> e per la <a href="{{ url('patente-nautica-senza-limiti/') }}">patente senza limiti</a>. <span class="todo">[Confermare con il cliente per quali patenti è disponibile.]</span></p>
+<h2>Come funziona</h2>
+<div class="table"><table><thead><tr><th>Parte</th><th>Cosa comprende</th></tr></thead><tbody><tr><td>Teoria</td><td>lezioni individuali con l’insegnante, nei giorni e negli orari che concordi con lui. <span class="todo">[Numero e durata delle lezioni da confermare con il cliente.]</span></td></tr><tr><td>Dove</td><td>la teoria si svolge [sede da confermare con il cliente: Roma Nord, a domicilio in quali zone, online]</td></tr><tr><td>Pratica</td><td>uscite in barca dal <a href="{{ url('scuola-nautica-ostia/') }}">Porto Turistico di Roma, a Ostia</a>, con l’istruttore a bordo solo per te. <span class="todo">[Numero minimo di uscite da confermare con il cliente.]</span></td></tr><tr><td>Esame</td><td>lo stesso del corso di gruppo: prova di teoria, carteggio e prova pratica in mare</td></tr></tbody></table></div>
+<h2>Perché sceglierlo</h2>
+<ul>
+<li>Orari flessibili: le lezioni si fissano di volta in volta, anche la sera o nel fine settimana. <span class="todo">[Verificare con il cliente eventuali giorni esclusi.]</span></li>
+<li>Tutta l’attenzione dell’insegnante è su di te: si torna sugli argomenti difficili quanto serve.</li>
+<li>Puoi accelerare o rallentare in base al tempo che hai prima dell’esame.</li>
+</ul>
+<h2>Che cosa è incluso</h2>
+<ul>
+<li>Lezioni di teoria individuali con l’insegnante.</li>
+<li>Dispense e carte nautiche fornite gratuitamente.</li>
+<li>Uscite in barca con istruttore a bordo.</li>
+<li>Assistenza per la pratica d’esame.</li>
+</ul>
+<h2>Quanto costa</h2>
+<div class="table"><table><thead><tr><th>Voce</th><th>Costo</th></tr></thead><tbody><tr><td>Corso di teoria individuale</td><td>80 € ogni lezione di 2 ore, in sede a Ostia</td></tr><tr><td>Uscite in barca</td><td>con il gruppo: 60 € a vela, 70 € a motore; uscite individuali: prezzo su richiesta</td></tr><tr><td>Tasse d’esame</td><td>circa 98 €</td></tr><tr><td>Visita medica</td><td>circa 60 € + marca da bollo da 16 €</td></tr><tr><td>Barca per il giorno dell’esame</td><td>con il gruppo: 60 € a vela, 70 € a motore; esame individuale: prezzo su richiesta</td></tr></tbody></table></div>
+<p>Per confrontarlo con il corso di gruppo vai a <a href="{{ url('costo-patente-nautica/') }}">quanto costa la patente nautica</a>.</p>
+<h2>Domande frequenti</h2>
+<p><strong>Quanto dura il corso individuale?</strong> Dipende da quante lezioni riesci a fare a settimana. <span class="todo">[Indicare una durata tipica con il cliente.]</span></p>
+<p><strong>Posso iniziare quando voglio?</strong> Sì, non devi aspettare che si formi un gruppo.</p>
+<p><strong>L’esame è diverso da quello del corso di gruppo?</strong> No, l’esame è lo stesso per tutti.</p>
+<p class="anpr-note">Prima di iscriverti: leggi la guida ai <a href="{{ url('requisiti-patente-nautica/') }}">requisiti per la patente nautica</a> (età, visita medica, documenti) e <a href="{{ url('faq-esame-patente-a-vela/') }}">le domande più frequenti all’esame pratico a vela</a>.</p>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Richiedi il corso individuale</h2>
+<p>Chiama Giordano al <a href="tel:+393389943245">338 994 3245</a> o scrivici dal modulo: ti proponiamo un calendario costruito sui tuoi orari.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Richiedi informazioni</a>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white">
+<p class="anpr-eyebrow">Patente nautica</p>
+<h2>Le altre patenti e i costi</h2>
+<div class="cols anpr-cards">
+<div class="col">
+<div class="anpr-card">
+<h3>Patente nautica entro 12 miglia</h3>
+<p>La patente entro 12 miglia ti permette di navigare lungo la costa con barche a motore e a vela. È il percorso scelto da chi…</p>
+<p class="anpr-more"><a href="{{ url('patente-nautica-entro-12-miglia/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Patente nautica senza limiti dalla costa</h3>
+<p>La patente senza limiti ti abilita a navigare oltre le 12 miglia dalla costa, anche in alto mare, con barche a motore e a…</p>
+<p class="anpr-more"><a href="{{ url('patente-nautica-senza-limiti/') }}">Scopri →</a></p>
+</div>
+</div>
+<div class="col">
+<div class="anpr-card">
+<h3>Quanto costa la patente nautica a Roma e Ostia</h3>
+<p>Per la patente nautica entro 12 miglia la spesa complessiva va da circa 1.000 a circa 1.450 euro. Dipende soprattutto dal…</p>
+<p class="anpr-more"><a href="{{ url('costo-patente-nautica/') }}">Scopri →</a></p>
+</div>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('patente-nautica/') }}">Tutte le patenti →</a></p>
+</section>
+{% endblock %}

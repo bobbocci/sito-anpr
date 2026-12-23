@@ -1,0 +1,265 @@
+{% extends "base.html" %}
+{% block title %}Corsi di vela e patente nautica a Roma e Ostia{% endblock %}
+{% block description %}Tutti i corsi dell'Accademia Nautica Panta Rei: patente nautica, corso di vela base, guida di gommone e barca a motore.{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/corsi/",
+   "url": "https://www.accademianauticapantarei.it/corsi/",
+   "name": "Corsi di vela e patente nautica a Roma e Ostia",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "datePublished": "2026-10-15T20:45:05+00:00",
+   "dateModified": "2026-12-16T18:24:06+00:00",
+   "description": "Tutti i corsi dell'Accademia Nautica Panta Rei: patente nautica, corso di vela base, guida di gommone e barca a motore.",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/corsi/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/corsi/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/corsi/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "I nostri corsi di nautica"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-eyebrow">I corsi</p>
+<h1>I nostri corsi</h1>
+<p class="anpr-lead">Dalla patente nautica al comando in autonomia: scegli la sezione che fa per te.</p>
+<p class="anpr-pills"><a href="#patente">Patente nautica</a><a href="#inizia">Corsi di vela</a><a href="#skipper">Diventa skipper</a><a href="#vacanza">Impara in vacanza</a><a href="#motore">Barca a motore</a><a href="#armatore">Hai una barca</a><a href="#istruttore">Diventa istruttore</a></p>
+</section>
+<section class="anpr-s anpr-band-white anpr-sec" id="patente">
+<h2>Patente nautica</h2>
+<div class="anpr-grid anpr-grid-2">
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Da zero</p>
+<h3><a href="{{ url('patente-nautica-entro-12-miglia/') }}">Patente nautica entro 12 miglia</a></h3>
+<p>Per navigare lungo la costa con barche a motore e a vela.</p>
+<p class="anpr-card-meta">Partenze aprile e ottobre · teoria a Roma Nord o a Ostia · minimo 7 uscite · teoria 340 €</p>
+<p class="anpr-more"><a href="{{ url('patente-nautica-entro-12-miglia/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Da zero</p>
+<h3><a href="{{ url('patente-nautica-senza-limiti/') }}">Patente nautica senza limiti</a></h3>
+<p>Per navigare oltre le 12 miglia, anche in alto mare.</p>
+<p class="anpr-card-meta">Partenze aprile e ottobre · teoria a Roma Nord o a Ostia · uscite a Ostia</p>
+<p class="anpr-more"><a href="{{ url('patente-nautica-senza-limiti/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Lezioni private</p>
+<h3><a href="{{ url('corso-patente-nautica-individuale/') }}">Patente nautica individuale</a></h3>
+<p>Per chi non riesce a seguire il calendario di un gruppo: studi da solo con l’istruttore, intorno ai tuoi impegni.</p>
+<p class="anpr-card-meta">Inizi quando vuoi · orari flessibili</p>
+<p class="anpr-more"><a href="{{ url('corso-patente-nautica-individuale/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Integrazione</p>
+<h3><a href="{{ url('integrazione-da-entro-le-12-miglia-senza-limiti/') }}">Da 12 miglia a senza limiti</a></h3>
+<p>Hai già la patente entro 12 miglia? Estendila con la sola teoria.</p>
+<p class="anpr-card-meta">Solo teoria</p>
+<p class="anpr-more"><a href="{{ url('integrazione-da-entro-le-12-miglia-senza-limiti/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Integrazione</p>
+<h3><a href="{{ url('integrazione-vela-motore/') }}">Integrazione vela</a></h3>
+<p>Hai già la patente a motore? Estendila alla vela con la sola pratica.</p>
+<p class="anpr-card-meta">Solo pratica · minimo 7 uscite a Ostia · 60 € a uscita</p>
+<p class="anpr-more"><a href="{{ url('integrazione-vela-motore/') }}">Scopri il corso →</a></p>
+</div>
+</div>
+<p class="anpr-more anpr-more-sec"><a href="{{ url('costo-patente-nautica/') }}">Quanto costa la patente nautica →</a></p>
+</section>
+<section class="anpr-s anpr-section anpr-sec" id="inizia">
+<h2>Corsi di vela</h2>
+<div class="anpr-grid anpr-grid-2">
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Principianti</p>
+<h3><a href="{{ url('corso-vela-di-base/') }}">Base</a></h3>
+<p>Per chi non ha mai navigato o ha poca esperienza.</p>
+<p class="anpr-card-meta">Uscite da 3 ore · 60 € a uscita</p>
+<p class="anpr-more"><a href="{{ url('corso-vela-di-base/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Intermedio</p>
+<h3><a href="{{ url('corso-vela-di-perfezionamento/') }}">Perfezionamento</a></h3>
+<p>Per chi ha già le basi e vuole più padronanza della barca.</p>
+<p class="anpr-card-meta">Uscite da 3 ore · 60 € a uscita</p>
+<p class="anpr-more"><a href="{{ url('corso-vela-di-perfezionamento/') }}">Scopri il corso →</a></p>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-cipria anpr-sec" id="skipper">
+<p class="anpr-eyebrow anpr-eyebrow-dark">Il percorso</p>
+<h2>Diventa skipper</h2>
+<p class="anpr-sub">Il <a href="{{ url('skipper/') }}">percorso skipper</a> riunisce i quattro corsi che portano al comando in autonomia. Puoi seguirli insieme o uno alla volta.</p>
+<div class="anpr-grid anpr-grid-4">
+<div class="anpr-card anpr-course anpr-step">
+<p class="anpr-step-num">01</p>
+<p class="anpr-tag">Passo 1</p>
+<h3><a href="{{ url('corso-di-ormeggio/') }}">Corso di ormeggio</a></h3>
+<p>Le manovre in porto, anche con il vento.</p>
+<p class="anpr-card-meta">3 incontri · 70 € a lezione</p>
+<p class="anpr-more"><a href="{{ url('corso-di-ormeggio/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course anpr-step">
+<p class="anpr-step-num">02</p>
+<p class="anpr-tag">Passo 2</p>
+<h3><a href="{{ url('corso-di-navigazione/') }}">Corso di navigazione</a></h3>
+<p>Il primo passo verso il comando: navigazioni lunghe e notturne.</p>
+<p class="anpr-card-meta">3 giornate · da 250 €</p>
+<p class="anpr-more"><a href="{{ url('corso-di-navigazione/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course anpr-step">
+<p class="anpr-step-num">03</p>
+<p class="anpr-tag">Passo 3</p>
+<h3><a href="{{ url('flottiglia-didattica/') }}">Flottiglia didattica</a></h3>
+<p>Ogni barca è condotta dagli allievi, con l’istruttore su un’altra barca.</p>
+<p class="anpr-card-meta">Durata e costo su richiesta</p>
+<p class="anpr-more"><a href="{{ url('flottiglia-didattica/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course anpr-step">
+<p class="anpr-step-num">04</p>
+<p class="anpr-tag">Passo 4</p>
+<h3><a href="{{ url('primo-comando-assistito/') }}">Primo comando assistito</a></h3>
+<p>Sei tu il comandante, con un istruttore a bordo pronto ad aiutarti.</p>
+<p class="anpr-card-meta">Durata e costo su richiesta</p>
+<p class="anpr-more"><a href="{{ url('primo-comando-assistito/') }}">Scopri il corso →</a></p>
+</div>
+</div>
+<p class="anpr-more"><a href="{{ url('skipper/') }}">Scopri il percorso skipper →</a></p>
+</section>
+<section class="anpr-s anpr-band-white anpr-sec" id="vacanza">
+<h2>Impara in vacanza</h2>
+<div class="anpr-grid anpr-grid-2">
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Tutti i livelli</p>
+<h3><a href="{{ url('crociera-scuola/') }}">Crociera scuola</a></h3>
+<p>Metà vacanza e metà scuola: da un giorno a una settimana in barca.</p>
+<p class="anpr-card-meta">Da 80 € a persona al giorno</p>
+<p class="anpr-more"><a href="{{ url('crociera-scuola/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-card-quiet">
+<p class="anpr-tag">Solo una giornata in mare?</p>
+<h3>Vacanze a vela</h3>
+<p>Aperitivi al tramonto, giornate e weekend in barca, senza lezioni.</p>
+<p class="anpr-more"><a href="{{ url('vacanze-a-vela/') }}">Guarda le vacanze a vela →</a></p>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-section anpr-sec" id="motore">
+<h2>Barca a motore</h2>
+<div class="anpr-grid anpr-grid-2">
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Principianti e neopatentati</p>
+<h3><a href="{{ url('powerboat-handling/') }}">Guida barca a motore e gommone</a></h3>
+<p>Condurre una barca a motore con sicurezza, oltre la patente.</p>
+<p class="anpr-card-meta">80 € a uscita, carburante escluso</p>
+<p class="anpr-more"><a href="{{ url('powerboat-handling/') }}">Scopri il corso →</a></p>
+</div>
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Avanzato</p>
+<h3><a href="{{ url('hi-speed-powerboat-handling/') }}">Guida veloce in barca a motore</a></h3>
+<p>Le massime prestazioni di una barca planante, in sicurezza.</p>
+<p class="anpr-card-meta">Per chi sa già condurre · 80 € a uscita, carburante escluso</p>
+<p class="anpr-more"><a href="{{ url('hi-speed-powerboat-handling/') }}">Scopri il corso →</a></p>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-section anpr-sec" id="armatore">
+<h2>Hai già la tua barca</h2>
+<div class="anpr-grid anpr-grid-2">
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Per armatori</p>
+<h3><a href="{{ url('personal-trainer-per-larmatore/') }}">Personal trainer per l’armatore</a></h3>
+<p>Un istruttore al tuo fianco sulla tua barca: prime uscite, ormeggi, ancoraggio, tender e crociere.</p>
+<p class="anpr-card-meta">Durata e costo su misura</p>
+<p class="anpr-more"><a href="{{ url('personal-trainer-per-larmatore/') }}">Scopri il servizio →</a></p>
+</div>
+</div>
+</section>
+<section class="anpr-s anpr-band-white anpr-sec" id="istruttore">
+<h2>Diventa istruttore</h2>
+<div class="anpr-grid anpr-grid-2">
+<div class="anpr-card anpr-course">
+<p class="anpr-tag">Professionale</p>
+<h3><a href="{{ url('corso-istruttore/') }}">Corso istruttore</a></h3>
+<p>Per chi vuole insegnare vela: comunicazione, didattica e normativa.</p>
+<p class="anpr-card-meta">Durata e costo su richiesta</p>
+<p class="anpr-more"><a href="{{ url('corso-istruttore/') }}">Scopri il corso →</a></p>
+</div>
+</div>
+<p class="anpr-small"> <span class="todo">[Prezzi ripresi dalle pagine dei corsi: da confermare con il cliente.]</span></p>
+</section>
+<section class="anpr-s anpr-section">
+<div class="anpr-cta">
+<h2>Non sai quale scegliere?</h2>
+<p>Dicci cosa vuoi fare in mare e che esperienza hai: ti consigliamo il corso e il calendario.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Chiedi consiglio</a>
+<a class="btn btn-ghost" href="tel:+393389943245">Chiama Giordano</a>
+</div>
+</div>
+</section>
+{% endblock %}

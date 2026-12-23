@@ -1,0 +1,62 @@
+# Accademia Nautica Panta Rei - sito statico
+# HTTPS e www obbligatori
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [L,R=301]
+
+# Nessuno deve poter leggere configurazione, libreria mail e stato del deploy
+<FilesMatch "^(config\.php|config\.example\.php|\.ftp-deploy-sync-state\.json)$">
+  Require all denied
+</FilesMatch>
+RewriteRule ^lib/ - [F,L]
+
+DirectoryIndex index.html index.php
+Options -Indexes
+ErrorDocument 404 /404/index.html
+
+# ---------------------------------------------------------------------------
+# Vecchio sito WordPress (hackerato): URL che non esistono più
+# Mappa completa nel progetto: claude/mappa-redirect-lancio.md
+# ---------------------------------------------------------------------------
+
+# Pagine spam iniettate dall'attacco (titolo-prodotto-123456/): sparite per sempre
+RewriteRule ^[A-Za-z0-9-]+-[0-9]{6,7}/?$ - [G,L]
+# Resti di WordPress
+RewriteRule ^(wp-admin|wp-includes|wp-json|wp-content/plugins|wp-content/themes)(/|$) - [G,L]
+RewriteRule ^(wp-login\.php|xmlrpc\.php|wp-cron\.php)$ - [G,L]
+RewriteRule ^(feed|comments/feed)/?$ - [G,L]
+
+# 301: pagine con un nuovo indirizzo
+RewriteRule ^home/?$ / [R=301,L]
+RewriteRule ^regata/?$ /corso-vela-di-base/ [R=301,L]
+RewriteRule ^(giordano|vision-mission-e-valori)/?$ /chi-siamo/ [R=301,L]
+RewriteRule ^i-corsi-dellaccademia/?$ /patente-nautica/ [R=301,L]
+RewriteRule ^(international-bareboat-skipper-sail-iyt-2|international-watchkeeper-flotilla-skipper-sail-iyt)/?$ /skipper/ [R=301,L]
+RewriteRule ^(international-crew-sail|iyt-introductory-sailing-skills-2-2)/?$ /corso-vela-di-base/ [R=301,L]
+RewriteRule ^marine-communications-vhf-short-range-certificate/?$ /corsi/ [R=301,L]
+RewriteRule ^(requisiti-morali-per-ottenere-la-patente-nautica|requisiti-fisici-per-ottenere-la-patente-nautica|nuovi-requisiti-della-vista-per-la-patente-nautica|dove-fare-il-versamento-per-la-tassa-desame-patente-nautica)/?$ /requisiti-patente-nautica/ [R=301,L]
+RewriteRule ^il-recupero-uomo-a-mare/?$ /faq-esame-patente-a-vela/ [R=301,L]
+RewriteRule ^wp-content/uploads/2015/05/MOB\.pdf$ /faq-esame-patente-a-vela/ [R=301,L]
+RewriteRule ^(come-fare-una-gassa-damante|ormeggio-perfetto-video|schianto-ormeggio-in-banchina)/?$ /corso-di-ormeggio/ [R=301,L]
+RewriteRule ^(le-geometrie-di-regata|la-regolazione-delle-vele|al-via-corso-regata|corso-avvicinamento-al-match-race|dispense-di-vela)/?$ /corso-vela-di-perfezionamento/ [R=301,L]
+RewriteRule ^inizio-corsi-patente-nautica-2/?$ /inizio-corsi-patente-nautica/ [R=301,L]
+
+# Da decidere dopo Search Console (oggi finiscono sul 404):
+# /lavora-con-noi/, /blog/wikinautica/download/ e manuali, /manutenzione-motore/,
+# /boat-breakfast/, /addio-e-ritorno-al-nubilato-o-al-celibato/,
+# /laccademia-sbarca-nellisola-di-montecristo/, /il-buono-regalo-natale-2015/, /corso-di-biologia-marina/
+
+# Cache
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/font-woff2 "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

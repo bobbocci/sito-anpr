@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block title %}Le nostre barche | Accademia Nautica Panta Rei{% endblock %}
+{% block description %}Abbiamo tre barche di proprietà: due a vela per la scuola di vela e una a motore per la scuola nautica a motore.{% endblock %}
+{% block og_image %}static/img/01_Orion_Beneteau_First-407_interno.jpg{% endblock %}
+{% block schema %}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.accademianauticapantarei.it/la-flotta/",
+   "url": "https://www.accademianauticapantarei.it/la-flotta/",
+   "name": "Le nostre barche - Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "isPartOf": {
+    "@id": "https://www.accademianauticapantarei.it/#website"
+   },
+   "primaryImageOfPage": {
+    "@id": "https://www.accademianauticapantarei.it/la-flotta/#primaryimage"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/la-flotta/#primaryimage"
+   },
+   "thumbnailUrl": "https://www.accademianauticapantarei.it/static/img/01_Orion_Beneteau_First-407_interno.jpg",
+   "datePublished": "2026-11-30T23:04:07+00:00",
+   "dateModified": "2026-12-17T22:28:55+00:00",
+   "breadcrumb": {
+    "@id": "https://www.accademianauticapantarei.it/la-flotta/#breadcrumb"
+   },
+   "inLanguage": "it-IT",
+   "potentialAction": [
+    {
+     "@type": "ReadAction",
+     "target": [
+      "https://www.accademianauticapantarei.it/la-flotta/"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "ImageObject",
+   "inLanguage": "it-IT",
+   "@id": "https://www.accademianauticapantarei.it/la-flotta/#primaryimage",
+   "url": "https://www.accademianauticapantarei.it/static/img/01_Orion_Beneteau_First-407_interno.jpg",
+   "contentUrl": "https://www.accademianauticapantarei.it/static/img/01_Orion_Beneteau_First-407_interno.jpg",
+   "width": 640,
+   "height": 426,
+   "caption": "Orion, Beneteau First 40.7: quadrato e tavolo da carteggio"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.accademianauticapantarei.it/la-flotta/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.accademianauticapantarei.it/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Le nostre barche"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.accademianauticapantarei.it/#website",
+   "url": "https://www.accademianauticapantarei.it/",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "description": "",
+   "publisher": {
+    "@id": "https://www.accademianauticapantarei.it/#organization"
+   },
+   "inLanguage": "it-IT"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.accademianauticapantarei.it/#organization",
+   "name": "Accademia Nautica Panta Rei - Scuola Nautica a Roma",
+   "url": "https://www.accademianauticapantarei.it/",
+   "logo": {
+    "@type": "ImageObject",
+    "inLanguage": "it-IT",
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/",
+    "url": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "contentUrl": "https://www.accademianauticapantarei.it/static/img/panta-rei_orizzontale_colori.png",
+    "width": 2000,
+    "height": 579,
+    "caption": "Accademia Nautica Panta Rei - Scuola Nautica a Roma"
+   },
+   "image": {
+    "@id": "https://www.accademianauticapantarei.it/#/schema/logo/image/"
+   },
+   "sameAs": [
+    "https://www.instagram.com/accademianauticapantarei/",
+    "https://www.facebook.com/accademianauticapantarei"
+   ]
+  }
+ ]
+}
+{% endblock %}
+{% block main %}
+<section class="anpr-s anpr-hero anpr-hero-text">
+<p class="anpr-eyebrow">La flotta</p>
+<h1>Le nostre barche</h1>
+<p class="anpr-lead">Abbiamo tre barche di proprietà: due a vela per la scuola di vela e una a motore per la scuola nautica a motore.</p>
+</section>
+<section class="anpr-s anpr-section anpr-prose">
+<h2>Orion – Beneteau First 40.7</h2>
+<p>La barca a vela più grande della flotta, usata dalla scuola di vela. </p>
+<div class="table"><table><tbody><tr><td>Cantiere</td><td>Beneteau</td></tr><tr><td>Modello</td><td>First 40.7</td></tr><tr><td>Anno</td><td>1999</td></tr><tr><td>Lunghezza</td><td>12 m</td></tr><tr><td>Larghezza</td><td>3,4 m</td></tr><tr><td>Pescaggio</td><td>2,4 m</td></tr><tr><td>Interni</td><td>3 cabine doppie, 1 bagno, 2 cuccette nel quadrato</td></tr></tbody></table></div>
+<figure class="gallery">
+<figure><img alt="Orion, Beneteau First 40.7: quadrato e tavolo da carteggio" decoding="async" height="426" loading="lazy" src="{{ url('static/img/01_Orion_Beneteau_First-407_interno.jpg') }}" width="640"/></figure>
+<figure><img alt="" decoding="async" height="899" loading="lazy" src="{{ url('static/img/F09ED383-7E7E-4E0E-A157-403A25CEB337.jpeg') }}" width="1599"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: strumentazione" decoding="async" height="466" loading="lazy" src="{{ url('static/img/07_Orion_Beneteau_First-407_strumenti.jpg') }}" width="622"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: quadrato e cucina" decoding="async" height="480" loading="lazy" src="{{ url('static/img/09_Orion_Beneteau_First-407_interno.jpg') }}" width="640"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: poppa" decoding="async" height="480" loading="lazy" src="{{ url('static/img/06_Orion_Beneteau_First-407_poppa.jpg') }}" width="640"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: cabina di prua" decoding="async" height="468" loading="lazy" src="{{ url('static/img/05_Orion_Beneteau_First-407_interno.jpg') }}" width="351"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: cabina di poppa" decoding="async" height="466" loading="lazy" src="{{ url('static/img/04_Orion_Beneteau_First-407_interno.jpg') }}" width="622"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: cucina a L" decoding="async" height="480" loading="lazy" src="{{ url('static/img/03_Orion_Beneteau_First-407_interno.jpg') }}" width="640"/></figure>
+<figure><img alt="Orion, Beneteau First 40.7: quadrato" decoding="async" height="480" loading="lazy" src="{{ url('static/img/02_Orion_Beneteau_First-407_interno.jpg') }}" width="640"/></figure>
+</figure>
+<h2>Bonheur – Beneteau First 36.7</h2>
+<p>La seconda barca a vela della scuola. </p>
+<div class="table"><table><tbody><tr><td>Cantiere</td><td>Beneteau</td></tr><tr><td>Modello</td><td>First 36.7</td></tr><tr><td>Anno</td><td>2001</td></tr><tr><td>Lunghezza</td><td>11 m</td></tr><tr><td>Larghezza</td><td>3,45 m</td></tr><tr><td>Pescaggio</td><td>2,36 m</td></tr><tr><td>Interni</td><td>3 cabine doppie, 1 bagno, 2 cuccette nel quadrato</td></tr></tbody></table></div>
+<figure class="gallery">
+<figure><img alt="Bonheur, Beneteau First 36.7: in porto" decoding="async" height="2048" loading="lazy" src="{{ url('static/img/IMG-20220509-WA0014.jpg') }}" width="1536"/></figure>
+<figure><img alt="Bonheur, Beneteau First 36.7: esterno" decoding="async" height="1204" loading="lazy" src="{{ url('static/img/1650212183824.jpg') }}" width="1600"/></figure>
+<figure><img alt="Bonheur, Beneteau First 36.7: esterno" decoding="async" height="1214" loading="lazy" src="{{ url('static/img/20220523233023570.jpeg') }}" width="1600"/></figure>
+</figure>
+<h2>Baila – Saver 615 Walkaround</h2>
+<p>La barca a motore della scuola, usata per i corsi di <a href="{{ url('powerboat-handling/') }}">guida barca a motore</a> e di <a href="{{ url('hi-speed-powerboat-handling/') }}">guida veloce</a> e per la pratica della patente nautica a motore.</p>
+<div class="table"><table><tbody><tr><td>Cantiere</td><td>Saver</td></tr><tr><td>Modello</td><td>615 Walkaround</td></tr><tr><td>Anno</td><td>2014</td></tr><tr><td>Lunghezza</td><td>6,15 m</td></tr><tr><td>Larghezza</td><td>2,48 m</td></tr><tr><td>Motore</td><td>fuoribordo Suzuki 150 CV</td></tr><tr><td>Interni</td><td>1 cabina doppia, 1 bagno</td></tr></tbody></table></div>
+<figure class="gallery">
+<figure><img alt="Baila, Saver 615 Walkaround: in navigazione" decoding="async" height="480" loading="lazy" src="{{ url('static/img/baila.jpg') }}" width="960"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: salpancora elettrico" decoding="async" height="540" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_8.jpg') }}" width="960"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: prendisole di prua con cuscini" decoding="async" height="751" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_6.jpg') }}" width="720"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: motore fuoribordo" decoding="async" height="960" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_5.jpg') }}" width="540"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: cuccette" decoding="async" height="540" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_4.jpg') }}" width="960"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: dettaglio" decoding="async" height="960" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_7.jpg') }}" width="540"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: dettaglio" decoding="async" height="540" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_3.jpg') }}" width="960"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: dettaglio" decoding="async" height="540" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_2.jpg') }}" width="960"/></figure>
+<figure><img alt="Baila, Saver 615 Walkaround: dettaglio" decoding="async" height="960" loading="lazy" src="{{ url('static/img/Saver615_Walkaraound_Baila_1.jpg') }}" width="540"/></figure>
+<figure><img alt="" decoding="async" height="541" loading="lazy" src="{{ url('static/img/37C28ECC-AA53-466D-8C34-706992852FA9_1_201_a-edited.jpeg') }}" width="1024"/></figure>
+</figure>
+</section>
+<section class="anpr-s anpr-section anpr-section-tight">
+<div class="anpr-cta">
+<h2>Sali a bordo</h2>
+<p>Vuoi provare una delle nostre barche? Scegli un corso o scrivici per prenotare un’uscita.</p>
+<div class="btns">
+<a class="btn" href="{{ url('contatti/') }}">Prenota una uscita</a>
+</div>
+</div>
+</section>
+{% endblock %}

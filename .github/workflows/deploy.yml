@@ -1,0 +1,58 @@
+name: Deploy su Aruba
+
+on:
+  # Per ora solo manuale (Actions > Deploy su Aruba > Run workflow).
+  # Quando il sito è approvato, togli il # dalle due righe sotto per pubblicare a ogni push su main.
+  # push:
+  #   branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Genera il sito
+        run: |
+          pip install -r requirements.txt
+          python build.py
+
+      - name: Controlla la configurazione
+        env:
+          FTP_SERVER: ${{ vars.FTP_SERVER }}
+          FTP_SERVER_DIR: ${{ vars.FTP_SERVER_DIR }}
+          HAS_USER: ${{ secrets.FTP_USERNAME != '' }}
+          HAS_PASS: ${{ secrets.FTP_PASSWORD != '' }}
+        run: |
+          ok=1
+          [ -n "$FTP_SERVER" ] || { echo "::error::Manca la variable FTP_SERVER"; ok=0; }
+          [ -n "$FTP_SERVER_DIR" ] || { echo "::error::Manca la variable FTP_SERVER_DIR"; ok=0; }
+          case "$FTP_SERVER_DIR" in */) ;; *) echo "::error::FTP_SERVER_DIR deve finire con /"; ok=0;; esac
+          [ "$HAS_USER" = "true" ] || { echo "::error::Manca il secret FTP_USERNAME"; ok=0; }
+          [ "$HAS_PASS" = "true" ] || { echo "::error::Manca il secret FTP_PASSWORD"; ok=0; }
+          [ $ok = 1 ]
+
+      - name: Carica via FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ vars.FTP_SERVER }}
+          protocol: ftps
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./dist/
+          server-dir: ${{ vars.FTP_SERVER_DIR }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            config.php
+            config.example.php

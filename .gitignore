@@ -1,0 +1,5 @@
+dist/
+preview/
+public/config.php
+.DS_Store
+__pycache__/
