@@ -1,10 +1,10 @@
 name: Deploy su Aruba
 
 on:
-  # Per ora solo manuale (Actions > Deploy su Aruba > Run workflow).
-  # Quando il sito è approvato, togli il # dalle due righe sotto per pubblicare a ogni push su main.
-  # push:
-  #   branches: [main]
+  # Ogni push su main genera il sito e lo carica su Aruba (in FTP_SERVER_DIR).
+  # Si può lanciare anche a mano: Actions > Deploy su Aruba > Run workflow.
+  push:
+    branches: [main]
   workflow_dispatch:
 
 concurrency:

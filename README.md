@@ -44,7 +44,7 @@ In *Settings → Secrets and variables → Actions*:
 - Secrets: `FTP_USERNAME` e `FTP_PASSWORD` (account FTP Aruba del dominio).
 - Variables: `FTP_SERVER` (nome del server FTP, come in FileZilla) e `FTP_SERVER_DIR` (cartella dove deve stare `index.html`, con `/` finale).
 
-Il deploy si lancia a mano: *Actions → Deploy su Aruba → Run workflow*. Per pubblicare a ogni push su `main`, togli il commento alle righe `push:` nel workflow.
+Ogni push su `main` pubblica il sito su Aruba (deploy automatico, attivo dal 23/12). Si può lanciare anche a mano: *Actions → Deploy su Aruba → Run workflow*. Oggi `FTP_SERVER_DIR` punta alla cartella di prova `NUOVO_SITO/`: al lancio va cambiata con la radice del sito.
 
 **Attenzione, primo deploy:** il webspace oggi contiene il WordPress hackerato. L'azione cancella solo i file che ha caricato lei, quindi i file di WordPress resterebbero sul server (compreso il codice malevolo). Prima del primo deploy: backup del vecchio sito, poi svuota la cartella del sito con FileZilla (o prova prima su una sottocartella di test con `FTP_SERVER_DIR`). Su Aruba disattiva anche il database WordPress se non serve più.
 

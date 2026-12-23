@@ -14,4 +14,4 @@ Scuola nautica e di vela di Giordano Battistelli, due sedi: Roma Nord (solo teor
 
 - `"online": false` finché il sito non va in produzione. Dati da confermare con Giordano: span `todo`, elencati da `python build.py`.
 - Grafica: direzione C (Barlow Condensed, rosso #D10000, antracite #3A3B3D, tagli diagonali). Niente blu, niente cipria.
-- Deploy solo manuale. Primo deploy su webspace svuotato dal WordPress hackerato.
+- Deploy automatico a ogni push su `main` (server ftplnx02.aruba.it). Per ora in `/www.accademianauticapantarei.it/NUOVO_SITO/` (prova); al lancio si sposta nella radice, dopo aver svuotato il WordPress hackerato.
